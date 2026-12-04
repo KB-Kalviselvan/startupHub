@@ -1,0 +1,87 @@
+/* Colors and fonts (Bootstrap variables overridden) */
+:root {
+  --ink: #0f1b2d;
+  --mist: #eef2f6;
+  --signal: #ffb703;
+  --bs-body-font-family: "Figtree", sans-serif;
+  --bs-body-color: var(--ink);
+  --bs-border-radius: 10px;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+
+h1, h2, h3, .logo {
+  font-family: "Bricolage Grotesque", sans-serif;
+  line-height: 1.15;
+}
+h2 { font-size: clamp(1.9rem, 4vw, 2.8rem); }
+
+/* Helpers */
+.bg-ink  { background: var(--ink); }
+.bg-mist { background: var(--mist); }
+.py-6    { padding-block: 5rem; }
+
+.logo { font-weight: 800; font-size: 1.4rem; }
+
+/* Custom button */
+.btn-signal {
+  --bs-btn-color: var(--ink);
+  --bs-btn-bg: var(--signal);
+  --bs-btn-border-color: var(--signal);
+  --bs-btn-hover-color: var(--ink);
+  --bs-btn-hover-bg: #fff;
+  --bs-btn-hover-border-color: #fff;
+  --bs-btn-active-bg: #fff;
+  --bs-btn-active-border-color: #fff;
+  font-weight: 600;
+}
+
+/* Hero */
+.hero {
+  background: var(--ink);
+  color: #fff;
+  padding: 6.5rem 0 7rem;
+}
+.hero h1 { font-weight: 800; max-width: 15ch; }
+.hero .lead { max-width: 55ch; margin: 1.4rem 0 2rem; color: #cbd5e1; }
+
+/* Accordion */
+.accordion { max-width: 760px; }
+.accordion-button {
+  font-weight: 600;
+  font-size: 1.2rem;
+  padding-inline: 0;
+}
+.accordion-button:not(.collapsed) {
+  background: transparent;
+  color: var(--ink);
+  box-shadow: none;
+}
+.accordion-button:focus { box-shadow: 0 0 0 3px var(--signal); }
+.accordion-body { padding-inline: 0; color: #4a5568; }
+
+/* Team */
+.avatar {
+  width: 84px;
+  height: 84px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--signal);
+  display: grid;
+  place-items: center;
+  font: 800 1.5rem "Bricolage Grotesque", sans-serif;
+}
+
+/* CTA */
+.cta { background: var(--signal); padding: 5rem 0; }
+.cta p { max-width: 50ch; }
+
+/* Footer */
+.footer-link { color: #cbd5e1; text-decoration: none; }
+.footer-link:hover { color: var(--signal); }
+footer { color: #cbd5e1; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
